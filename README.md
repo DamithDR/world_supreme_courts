@@ -2,61 +2,62 @@
 
 ## Africa
 
-| Jurisdiction | J | WS | OS | PS | Data Start | Data End | Language |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| [Algeria](https://www.coursupreme.dz/) | ✗ | ✗ | ✓ | ✗ | - | Today | AR |
-| [Angola](https://tribunalsupremo.ao/) | ✓ | ✗ | ✓ | ✗ | - | Today | PT |
-| [Benin](https://coursupreme.bj/jurisadmin/arrets-database) | ✓ | ✗ | ✗ | ✗ | 1969 | Today | FR |
-| [Botswana](https://www.justice.gov.bw/) | ✗ | ✗ | ✗ | ✗ | - | - | EN |
-| [Burkina Faso](https://www.cour-cassation.gov.bf/) | ✓ | ✗ | ✗ | ✗ | - | - | FR |
-| [Burundi](https://juricaf.org/recherche/+/facet_pays:Burundi) | ✓ | ✗ | ✗ | ✗ | - | - | FR |
-| [Côte d'Ivoire](https://coursupreme.ci/#) | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Cabo Verde](https://www.stj.cv/) | ✓ | ✗ | ✗ | ✗ | 2020 | Today | PT |
-| [Cameroon](https://coursupreme.cm/) | ✓ | ✗ | ✗ | ✗ | 2019 | 2024 | EN/FR |
-| [Central African Republic](https://juricaf.org/recherche/+/facet_pays%3AR%C3%A9publique_centrafricaine) | ✓ | ✗ | ✗ | ✗ | - | - | FR |
-| Chad | ✗ | ✗ | ✗ | ✗ | - | - | FR/AR |
-| Comoros | ✗ | ✗ | ✗ | ✗ | - | - | SWB/AR/FR |
-| [Congo (Congo-Brazzaville)](https://juricaf.org/recherche/congo) | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| Djibouti | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Egypt](https://www.cc.gov.eg/) | ✗ | ✗ | ✗ | ✗ | - | - | AR |
-| [Equatorial Guinea](https://coursupreme.org.gn/en/mots-de-bienvenue-sur-le-site-de-la-cour-supreme-de-guinee/) | ✗ | ✗ | ✗ | ✗ | - | Today | FR |
-| Eritrea | ✗ | ✗ | ✗ | ✗ | - | - | AR/EN |
-| [Eswatini (fmr. "Swaziland")](https://eswatinilii.org/judgments/SZSC/) | ✓ | ✗ | ✗ | ✗ | 1973 | 2025 | EN |
-| [Ethiopia](https://www.fsc.gov.et/) | ✓ | ✗ | ✗ | ✗ | - | - | AM |
-| Gabon | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Gambia](https://judiciary.gov.gm/supreme-court) | ✗ | ✗ | ✗ | ✗ | - | - | EN |
-| [Ghana](https://ghalii.org/judgments/GHASC/) | ✓ | ✗ | ✓ | ✗ | 1963 | Today | EN |
-| [Guinea](https://coursupreme.org.gn/en/jurisprudence/) | ✓ | ✗ | ✗ | ✗ | - | - | FR |
-| Guinea-Bissau | ✗ | ✗ | ✗ | ✗ | - | - | PT |
-| [Kenya](https://supremecourt.judiciary.go.ke/) | ✓ | ✗ | ✗ | ✓ | 2014 | 2025 | EN |
-| [Lesotho](https://lesotholii.org/judgments/) | ✓ | ✗ | ✗ | ✗ | 1980 | Today | EN |
-| [Liberia](https://judiciary.gov.lr/opinions/) | ✓ | ✗ | ✗ | ✗ | 1861 | Today | EN |
-| [Libya](https://supremecourt.gov.ly/) | ✓ | ✗ | ✗ | ✗ | - | - | AR |
-| Madagascar | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Malawi](https://malawilii.org/judgments/MWSC/) | ✓ | ✗ | ✗ | ✗ | 1979 | Today | EN |
-| Mali | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| Mauritania | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Mauritius](https://supremecourt.govmu.org/judgment-search) | ✓ | ✗ | ✗ | ✗ | - | Today | EN |
-| Morocco | ✗ | ✗ | ✗ | ✗ | - | - | AR |
-| [Mozambique](https://www.ts.gov.mz/acordaos-do-tribunal-supremo/) | ✓ | ✗ | ✗ | ✗ | - | - | PT |
-| [Namibia](https://ejustice.moj.na/Supreme%20Court/Judgments/Pages/default.aspx) | ✓ | ✗ | ✗ | ✗ | - | Today | EN |
-| [Niger](http://v1.ahjucaf.org/Niger-Cour-supreme,4609.html) | ✗ | ✗ | ✗ | ✗ | - | - | FR |
-| [Nigeria](https://supremecourt.gov.ng/) | ✓ | ✗ | ✗ | ✗ | 1909 | 2017 | EN |
-| [Rwanda](https://amategeko.gov.rw/) | ✓ | ✗ | ✗ | ✗ | 2005 | Today | EN |
-| Sao Tome and Principe | ✗ | ✗ | ✗ | ✗ | - | - | PT |
+| Jurisdiction                                                                                                                                          | J | WS | OS | PS | Data Start | Data End | Language |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|:---:|:---:|:---:|:---:|:---:|:---:|---|
+| [Algeria](https://www.coursupreme.dz/)                                                                                                                | ✗ | ✗ | ✓ | ✗ | - | Today | AR |
+| [Angola](https://tribunalsupremo.ao/)                                                                                                                 | ✓ | ✗ | ✓ | ✗ | - | Today | PT |
+| [Benin](https://coursupreme.bj/jurisadmin/arrets-database)                                                                                            | ✓ | ✗ | ✗ | ✗ | 1969 | Today | FR |
+| [Botswana](https://www.justice.gov.bw/)                                                                                                               | ✗ | ✗ | ✗ | ✗ | - | - | EN |
+| [Burkina Faso](https://www.cour-cassation.gov.bf/)                                                                                                    | ✓ | ✗ | ✗ | ✗ | - | - | FR |
+| [Burundi](https://juricaf.org/recherche/+/facet_pays:Burundi)                                                                                         | ✓ | ✗ | ✗ | ✗ | - | - | FR |
+| [Côte d'Ivoire](https://coursupreme.ci/#)                                                                                                             | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Cabo Verde](https://www.stj.cv/)                                                                                                                     | ✓ | ✗ | ✗ | ✗ | 2020 | Today | PT |
+| [Cameroon](https://coursupreme.cm/)                                                                                                                   | ✓ | ✗ | ✗ | ✗ | 2019 | 2024 | EN/FR |
+| [Central African Republic](https://juricaf.org/recherche/+/facet_pays%3AR%C3%A9publique_centrafricaine)                                               | ✓ | ✗ | ✗ | ✗ | - | - | FR |
+| Chad                                                                                                                                                  | ✗ | ✗ | ✗ | ✗ | - | - | FR/AR |
+| Comoros                                                                                                                                               | ✗ | ✗ | ✗ | ✗ | - | - | SWB/AR/FR |
+| [Congo (Congo-Brazzaville)](https://juricaf.org/recherche/congo)                                                                                      | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Democratic Republic of the Congo](https://juristerdc.com/search?juridiction=Cour+de+Cassation)                                                                                                                  | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| Djibouti                                                                                                                                              | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Egypt](https://www.cc.gov.eg/)                                                                                                                       | ✗ | ✗ | ✗ | ✗ | - | - | AR |
+| [Equatorial Guinea](https://coursupreme.org.gn/en/mots-de-bienvenue-sur-le-site-de-la-cour-supreme-de-guinee/)                                        | ✗ | ✗ | ✗ | ✗ | - | Today | FR |
+| Eritrea                                                                                                                                               | ✗ | ✗ | ✗ | ✗ | - | - | AR/EN |
+| [Eswatini (fmr. "Swaziland")](https://eswatinilii.org/judgments/SZSC/)                                                                                | ✓ | ✗ | ✗ | ✗ | 1973 | 2025 | EN |
+| [Ethiopia](https://www.fsc.gov.et/)                                                                                                                   | ✓ | ✗ | ✗ | ✗ | - | - | AM |
+| Gabon                                                                                                                                                 | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Gambia](https://judiciary.gov.gm/supreme-court)                                                                                                      | ✗ | ✗ | ✗ | ✗ | - | - | EN |
+| [Ghana](https://ghalii.org/judgments/GHASC/)                                                                                                          | ✓ | ✗ | ✓ | ✗ | 1963 | Today | EN |
+| [Guinea](https://coursupreme.org.gn/en/jurisprudence/)                                                                                                | ✓ | ✗ | ✗ | ✗ | - | - | FR |
+| Guinea-Bissau                                                                                                                                         | ✗ | ✗ | ✗ | ✗ | - | - | PT |
+| [Kenya](https://supremecourt.judiciary.go.ke/)                                                                                                        | ✓ | ✗ | ✗ | ✓ | 2014 | 2025 | EN |
+| [Lesotho](https://lesotholii.org/judgments/)                                                                                                          | ✓ | ✗ | ✗ | ✗ | 1980 | Today | EN |
+| [Liberia](https://judiciary.gov.lr/opinions/)                                                                                                         | ✓ | ✗ | ✗ | ✗ | 1861 | Today | EN |
+| [Libya](https://supremecourt.gov.ly/)                                                                                                                 | ✓ | ✗ | ✗ | ✗ | - | - | AR |
+| Madagascar                                                                                                                                            | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Malawi](https://malawilii.org/judgments/MWSC/)                                                                                                       | ✓ | ✗ | ✗ | ✗ | 1979 | Today | EN |
+| Mali                                                                                                                                                  | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| Mauritania                                                                                                                                            | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Mauritius](https://supremecourt.govmu.org/judgment-search)                                                                                           | ✓ | ✗ | ✗ | ✗ | - | Today | EN |
+| Morocco                                                                                                                                               | ✗ | ✗ | ✗ | ✗ | - | - | AR |
+| [Mozambique](https://www.ts.gov.mz/acordaos-do-tribunal-supremo/)                                                                                     | ✓ | ✗ | ✗ | ✗ | - | - | PT |
+| [Namibia](https://ejustice.moj.na/Supreme%20Court/Judgments/Pages/default.aspx)                                                                       | ✓ | ✗ | ✗ | ✗ | - | Today | EN |
+| [Niger](http://v1.ahjucaf.org/Niger-Cour-supreme,4609.html)                                                                                           | ✗ | ✗ | ✗ | ✗ | - | - | FR |
+| [Nigeria](https://supremecourt.gov.ng/)                                                                                                               | ✓ | ✗ | ✗ | ✗ | 1909 | 2017 | EN |
+| [Rwanda](https://amategeko.gov.rw/)                                                                                                                   | ✓ | ✗ | ✗ | ✗ | 2005 | Today | EN |
+| Sao Tome and Principe                                                                                                                                 | ✗ | ✗ | ✗ | ✗ | - | - | PT |
 | [Senegal](https://juricaf.org/recherche/+/facet_pays_juridiction%3AS%C3%A9n%C3%A9gal_%7C_Cour_supr%C3%AAme%2Cfacet_pays%3AS%C3%A9n%C3%A9gal?tri=DESC) | ✓ | ✗ | ✗ | ✗ | 1988 | 2024 | FR |
-| [Seychelles](https://www.judiciary.sc/seychelles-law-reports/) | ✓ | ✗ | ✗ | ✗ | - | - | EN |
-| [Sierra Leone](https://sierralii.gov.sl/judgments/SLSC/) | ✓ | ✗ | ✗ | ✗ | 1921 | Today | EN |
-| [Somalia](https://supremecourt.gov.so/) | ✗ | ✗ | ✗ | ✗ | - | - | SO |
-| [South Africa](https://www.concourt.org.za/) | ✓ | ✗ | ✗ | ✗ | 1947 | Today | EN |
-| [South Sudan](https://mojca.gov.ss/supreme-court/) | ✗ | ✗ | ✗ | ✗ | - | - | EN |
-| Sudan | ✗ | ✗ | ✗ | ✗ | - | - | AR |
-| [Tanzania](https://tanzlii.org/en/judgments/TZCA/) | ✓ | ✗ | ✗ | ✗ | 1937 | Today | EN |
-| [Togo](https://juricaf.org/recherche/+/facet_pays%3ATogo) | ✓ | ✗ | ✗ | ✗ | - | - | FR |
-| [Tunisia](https://juricaf.org/recherche/+/facet_pays_juridiction%3ATunisie_%7C_Cour_de_cassation%2Cfacet_pays%3ATunisie?tri=DESC) | ✓ | ✗ | ✗ | ✗ | - | - | FR/AR |
-| [Uganda](https://ulii.org/en/judgments/UGSC/) | ✓ | ✗ | ✓ | ✗ | 1978 | Today | EN |
-| [Zambia](https://www.zambialii.org/judgments/ZMSC/) | ✓ | ✗ | ✗ | ✗ | 1941 | Today | EN |
-| [Zimbabwe](https://zimlii.org/judgments/ZWSC/) | ✓ | ✗ | ✗ | ✗ | 1983 | Today | EN |
+| [Seychelles](https://www.judiciary.sc/seychelles-law-reports/)                                                                                        | ✓ | ✗ | ✗ | ✗ | - | - | EN |
+| [Sierra Leone](https://sierralii.gov.sl/judgments/SLSC/)                                                                                              | ✓ | ✗ | ✗ | ✗ | 1921 | Today | EN |
+| [Somalia](https://supremecourt.gov.so/)                                                                                                               | ✗ | ✗ | ✗ | ✗ | - | - | SO |
+| [South Africa](https://www.concourt.org.za/)                                                                                                          | ✓ | ✗ | ✗ | ✗ | 1947 | Today | EN |
+| [South Sudan](https://mojca.gov.ss/supreme-court/)                                                                                                    | ✗ | ✗ | ✗ | ✗ | - | - | EN |
+| Sudan                                                                                                                                                 | ✗ | ✗ | ✗ | ✗ | - | - | AR |
+| [Tanzania](https://tanzlii.org/en/judgments/TZCA/)                                                                                                    | ✓ | ✗ | ✗ | ✗ | 1937 | Today | EN |
+| [Togo](https://juricaf.org/recherche/+/facet_pays%3ATogo)                                                                                             | ✓ | ✗ | ✗ | ✗ | - | - | FR |
+| [Tunisia](https://juricaf.org/recherche/+/facet_pays_juridiction%3ATunisie_%7C_Cour_de_cassation%2Cfacet_pays%3ATunisie?tri=DESC)                     | ✓ | ✗ | ✗ | ✗ | - | - | FR/AR |
+| [Uganda](https://ulii.org/en/judgments/UGSC/)                                                                                                         | ✓ | ✗ | ✓ | ✗ | 1978 | Today | EN |
+| [Zambia](https://www.zambialii.org/judgments/ZMSC/)                                                                                                   | ✓ | ✗ | ✗ | ✗ | 1941 | Today | EN |
+| [Zimbabwe](https://zimlii.org/judgments/ZWSC/)                                                                                                        | ✓ | ✗ | ✗ | ✗ | 1983 | Today | EN |
 
 ## Asia
 
